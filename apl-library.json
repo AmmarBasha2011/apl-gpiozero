@@ -1,18 +1,19 @@
 {
-  "name": "gpiozero",
-  "version": "1.0.0",
-  "title": "مكتبة gpiozero للغة APL",
-  "description": "التحكم في دبابيس GPIO. كلمات عربية للغة APL تلف حزمة gpiozero.",
-  "entry": "gpiozero_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "gpiozero"
-  ],
-  "keywords": [
-    "apl",
-    "arabic",
-    "gpiozero"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-gpiozero"
+ "name": "gpiozero",
+ "version": "1.0.0",
+ "title": "مكتبة gpiozero للغة APL",
+ "description": "التحكم في دبابيس GPIO. كلمات عربية للغة APL تلف حزمة gpiozero.",
+ "entry": "gpiozero_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "gpiozero"
+ ],
+ "keywords": [
+  "apl",
+  "arabic",
+  "gpiozero"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-gpiozero",
+ "package": "gpiozero"
 }
